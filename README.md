@@ -50,7 +50,7 @@ Tabel: **`items`**
 **POST** `/api/items`
 
 #### Request Body
-
+```json
 {
   "customer_name": "Budi",
   "shoe_brand": "Nike",
@@ -58,9 +58,10 @@ Tabel: **`items`**
   "notes": "Noda oli di sol",
   "price": 35000
 }
-
+```
 
 ### Respon
+```json
 {
   "id": "uuid-otomatis",
   "customer_name": "Budi",
@@ -71,13 +72,13 @@ Tabel: **`items`**
   "notes": "Noda oli di sol",
   "created_at": "2025-10-23T10:00:00Z"
 }
-
+```
 
 ### Read All Items
 **GET** `/api/items`
 
 ### Respon
-
+```json
   {
     "id": "uuid-otomatis",
     "customer_name": "Budi",
@@ -95,7 +96,7 @@ Tabel: **`items`**
     "price": 40000
   }
 ]
-
+```
 ### Read Items by Status
 **GET** `/api/items?status=Selesai`
 
@@ -103,12 +104,14 @@ Tabel: **`items`**
 **PUT** `/api/items/api/items/8a4b72c3-55c9-4db9-bb4d-9b7a31b2e1af`
 
 ### Request Body
+```json
 {
   "status": "Selesai"
 }
-
+```
 
 ### Respon
+```json
 {
   "id": "8a4b72c3-55c9-4db9-bb4d-9b7a31b2e1af",
   "customer_name": "Budi",
@@ -119,20 +122,22 @@ Tabel: **`items`**
   "finished_at": "2025-10-23T12:00:00Z",
   "updated_at": "2025-10-23T12:00:00Z"
 }
-
+```
 
 ### Delete Item
 **DELETE** `/api/items/api/items/8a4b72c3-55c9-4db9-bb4d-9b7a31b2e1af`
 
 ### Respon
+```json
 {
   "message": "Item deleted"
 }
-
+```
 ### Link Deploy
 [https://vercel.com/alfarelshadats-projects/responsi_mod_1/5FeHndT5Y86ds4x7Nu2uBgwX7B1d]
 
 ```
+
 
 
 
