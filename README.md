@@ -44,7 +44,7 @@ Tabel: **`items`**
 
 
 ##  Contoh Request & Response
-
+```markdown
 ### Create Item
 **POST** `/api/items`
 
@@ -57,7 +57,7 @@ Tabel: **`items`**
   "notes": "Noda oli di sol",
   "price": 35000
 }
-```json
+
 
 ### Respon
 {
@@ -71,12 +71,12 @@ Tabel: **`items`**
   "created_at": "2025-10-23T10:00:00Z"
 }
 
-```json
+
 ### Read All Items
 **GET** `/api/items`
-```json
+
 ### Respon
-[
+
   {
     "id": "uuid-otomatis",
     "customer_name": "Budi",
@@ -94,19 +94,19 @@ Tabel: **`items`**
     "price": 40000
   }
 ]
-```json
+
 ### Read Items by Status
 **GET** `/api/items?status=Selesai`
-```json
+
 ### Update Item
 **PUT** `/api/items/api/items/8a4b72c3-55c9-4db9-bb4d-9b7a31b2e1af`
-```json
+
 ### Request Body
 {
   "status": "Selesai"
 }
 
-```json
+
 ### Respon
 {
   "id": "8a4b72c3-55c9-4db9-bb4d-9b7a31b2e1af",
@@ -118,18 +118,19 @@ Tabel: **`items`**
   "finished_at": "2025-10-23T12:00:00Z",
   "updated_at": "2025-10-23T12:00:00Z"
 }
-```json
+
 
 ### Delete Item
 **DELETE** `/api/items/api/items/8a4b72c3-55c9-4db9-bb4d-9b7a31b2e1af`
-```json
+
 ### Respon
 {
   "message": "Item deleted"
 }
-```json
+
 ### Link Deploy
 `https://vercel.com/alfarelshadats-projects/responsi_mod_1/5FeHndT5Y86ds4x7Nu2uBgwX7B1d`
 
-```json
+
+
 
