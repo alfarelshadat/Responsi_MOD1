@@ -1,16 +1,16 @@
-# 👟 Wash Shoes API (Cuci Sepatu)
+#  Wash Shoes API (Cuci Sepatu)
 
-## 📖 Deskripsi Umum Proyek
+##  Deskripsi Umum Proyek
 Wash Shoes API adalah layanan **RESTful API** sederhana yang dibuat menggunakan **Node.js** dan **Express.js**, dengan **Supabase** sebagai basis data cloud (PostgreSQL).  
 API ini digunakan untuk mencatat, memperbarui, dan mengelola daftar sepatu yang sedang dicuci di sebuah layanan laundry sepatu.
 
 Aplikasi ini telah di-deploy ke **Vercel**, sehingga dapat diakses secara publik.
 
----
 
-## 🎯 Tujuan dan Fitur Utama
 
-### 🎯 Tujuan
+##  Tujuan dan Fitur Utama
+
+###  Tujuan
 Menyediakan API yang dapat melakukan operasi **CRUD (Create, Read, Update, Delete)** untuk data sepatu yang dicuci, lengkap dengan fitur **filter status** seperti `GET /api/items?status=Selesai`.
 
 ### ⚙️ Fitur Utama
@@ -21,9 +21,9 @@ Menyediakan API yang dapat melakukan operasi **CRUD (Create, Read, Update, Delet
 - Hapus data sepatu (`DELETE /api/items/:id`)
 - Terhubung langsung ke database **Supabase**
 
----
 
-## 🧩 Struktur Data
+
+##  Struktur Data
 
 Tabel: **`items`**
 
@@ -41,9 +41,9 @@ Tabel: **`items`**
 | created_at | TIMESTAMP | Tanggal data dibuat |
 | updated_at | TIMESTAMP | Tanggal data diubah |
 
----
 
-## 🔧 Contoh Request & Response
+
+##  Contoh Request & Response
 
 ### Create Item
 **POST** `/api/items`
@@ -129,4 +129,5 @@ Tabel: **`items`**
 
 ### Link Deploy
 `https://vercel.com/alfarelshadats-projects/responsi_mod_1/5FeHndT5Y86ds4x7Nu2uBgwX7B1d`
+
 
