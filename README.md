@@ -45,11 +45,12 @@ Tabel: **`items`**
 
 ##  Contoh Request & Response
 ```markdown
+
 ### Create Item
 **POST** `/api/items`
 ```
 #### Request Body
-```json
+
 {
   "customer_name": "Budi",
   "shoe_brand": "Nike",
@@ -57,7 +58,7 @@ Tabel: **`items`**
   "notes": "Noda oli di sol",
   "price": 35000
 }
-```
+
 
 ### Respon
 {
@@ -132,6 +133,7 @@ Tabel: **`items`**
 [https://vercel.com/alfarelshadats-projects/responsi_mod_1/5FeHndT5Y86ds4x7Nu2uBgwX7B1d]
 
 ```
+
 
 
 
